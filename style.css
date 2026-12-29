@@ -1,0 +1,44 @@
+body {
+    font-family: sans-serif;
+}
+header {
+    background-color:darkslategrey;
+}
+.fon {
+    background-color: darkslategrey;
+    margin: 10px;
+}
+p {
+    color: red;
+    font-size: 25px;
+}
+li {
+    list-style: url(Arrow.svg);
+    margin: 16px;
+   
+}
+h1 {
+    text-align: center;
+}
+h2 {
+    text-align: center;
+    border-top: 5px solid black;
+    border-bottom: 5px solid black;
+    margin-top: 10px;
+}
+.abc {
+    background-color:darkslategrey;
+     font-size: 15px; 
+     color: white;
+     padding: 15px;
+
+}
+.ruchka {
+    background-color:darkslategrey;
+     font-size: 15px; 
+     color: white;
+     padding: 15px;
+}
+footer {
+    background-color: darkslategrey;
+}
